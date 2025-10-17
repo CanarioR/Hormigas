@@ -1,0 +1,15 @@
+# Dependencias para los ejemplos de Algoritmo de Colonia de Hormigas
+
+# Bibliotecas científicas y numéricas
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Bibliotecas adicionales para análisis de datos (opcional)
+pandas>=1.3.0
+seaborn>=0.11.0
+
+# Para guardar animaciones (opcional)
+pillow>=8.3.0
+
+# Para medición de rendimiento
+psutil>=5.8.0

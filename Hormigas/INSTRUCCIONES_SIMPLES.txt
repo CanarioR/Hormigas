@@ -1,0 +1,136 @@
+"""
+INSTRUCCIONES SIMPLES - VERSIONES FUNCIONALES
+==============================================
+
+Si tienes problemas con botones que no aparecen o interfaz que no funciona,
+USA ESTAS VERSIONES FUNCIONALES.
+
+PASO 1: Ejecutar ACO para TSP
+------------------------------
+python aco_funcional.py
+
+RESULTADO ESPERADO:
+- Se abre una ventana con el título "🐜 ACO - Algoritmo de Colonia de Hormigas"
+- Verás un gráfico con ciudades (puntos rojos)
+- A la DERECHA hay un panel de información
+- EN LA PARTE INFERIOR hay 3 BOTONES GRANDES:
+  * ▶ INICIAR (verde)
+  * ⏸ PAUSAR (naranja)
+  * 🔄 REINICIAR (rojo)
+
+CÓMO USAR:
+1. Click en "▶ INICIAR" para comenzar el algoritmo
+2. Click en "⏸ PAUSAR" para pausar/reanudar
+3. Click en "🔄 REINICIAR" para empezar de nuevo
+4. Observa cómo encuentra el mejor camino (línea verde)
+
+
+PASO 2: Ejecutar Pathfinding
+-----------------------------
+python pathfinding_funcional.py
+
+RESULTADO ESPERADO:
+- Se abre una ventana con el título "🐜 Pathfinding ACO"
+- Verás un grid con:
+  * Punto verde = Inicio
+  * Punto rojo = Destino
+  * Celdas negras = Obstáculos
+- A la DERECHA hay un panel de información
+- EN LA PARTE INFERIOR hay 3 BOTONES GRANDES:
+  * ▶ INICIAR (verde)
+  * ⏸ PAUSAR (naranja)
+  * 🔄 REINICIAR (rojo)
+
+CÓMO USAR:
+1. Click en "▶ INICIAR" para comenzar la búsqueda
+2. Click en "⏸ PAUSAR" para pausar/reanudar
+3. Click en "🔄 REINICIAR" para empezar de nuevo
+4. Observa cómo encuentra el camino (línea roja)
+
+
+VERIFICACIÓN
+------------
+python -m py_compile aco_funcional.py
+python -m py_compile pathfinding_funcional.py
+
+Si no hay mensajes de error, todo está OK.
+
+
+SOLUCIÓN DE PROBLEMAS
+----------------------
+
+Problema: "No veo los botones"
+Solución: Los botones están en la PARTE INFERIOR de la ventana.
+         Maximiza la ventana si es necesario.
+
+Problema: "Los botones no hacen nada"
+Solución: Asegúrate de hacer click directamente en el texto del botón
+         (▶ INICIAR, ⏸ PAUSAR, 🔄 REINICIAR)
+
+Problema: "La ventana se cierra inmediatamente"
+Solución: Ejecuta desde la terminal/PowerShell, no con doble click
+
+Problema: "Error de importación de tkinter"
+Solución Windows: tkinter viene incluido con Python
+Solución Linux: sudo apt-get install python3-tk
+
+Problema: "Error de matplotlib"
+Solución: pip install matplotlib numpy
+
+
+CARACTERÍSTICAS PRINCIPALES
+----------------------------
+
+ACO Funcional (aco_funcional.py):
+- 12 ciudades aleatorias
+- 15 hormigas
+- Visualización del mejor tour
+- Estadísticas en tiempo real
+- Panel de información detallado
+
+Pathfinding Funcional (pathfinding_funcional.py):
+- Grid 20x15
+- 10 hormigas
+- Laberinto con obstáculos
+- Visualización del mejor camino
+- Estadísticas de éxito
+
+
+POR QUÉ ESTAS VERSIONES SON MEJORES
+------------------------------------
+
+1. Interfaz MÁS SIMPLE
+   - Solo 3 botones grandes
+   - Fácil de entender
+   - No hay confusión
+
+2. SIEMPRE FUNCIONAL
+   - Los botones SIEMPRE aparecen
+   - No hay problemas de layout
+   - Tkinter es más estable que matplotlib widgets
+
+3. CÓDIGO MÁS CLARO
+   - Menos líneas de código
+   - Más fácil de entender
+   - Mejor para aprender
+
+4. SIN DEPENDENCIAS COMPLEJAS
+   - Solo numpy y matplotlib
+   - tkinter viene incluido
+   - No hay librerías extras
+
+
+RESUMEN
+-------
+
+USA: python aco_funcional.py
+USA: python pathfinding_funcional.py
+
+ESPERA: Ventana con botones en la parte inferior
+CLICK: En "▶ INICIAR" para comenzar
+OBSERVA: Cómo el algoritmo encuentra la mejor solución
+
+¡ESO ES TODO! 🐜✨
+"""
+
+# Este archivo es solo documentación, no necesitas ejecutarlo
